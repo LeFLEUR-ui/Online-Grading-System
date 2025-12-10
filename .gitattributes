@@ -1,0 +1,14 @@
+*.php linguist-language=PHP text eol=lf
+
+/vendor/** linguist-vendored
+/node_modules/** linguist-vendored
+/tests/** linguist-vendored
+*.json linguist-vendored
+*.lock linguist-vendored
+*.md linguist-vendored
+.env linguist-vendored
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
